@@ -1,0 +1,126 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-overlay);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.modal {
+  background-color: var(--surface-color);
+  border: 1px solid var(--gold-dark);
+  border-radius: 8px;
+  padding: 50px 40px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: var(--shadow-gold);
+  transform: translateY(20px);
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.iconWrapper {
+  display: inline-flex;
+  padding: 16px;
+  background-color: var(--surface-color-light);
+  border-radius: 50%;
+  margin-bottom: 24px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.icon {
+  color: var(--gold-primary);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  font-size: 15px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--transition);
+  background-color: var(--surface-color-light);
+}
+
+.option input {
+  display: none;
+}
+
+.option:hover {
+  border-color: rgba(212, 175, 55, 0.5);
+  background-color: rgba(212, 175, 55, 0.05);
+}
+
+.option.selected {
+  border-color: var(--gold-primary);
+  background-color: rgba(212, 175, 55, 0.1);
+}
+
+.country {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.currency {
+  color: var(--gold-primary);
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
+
+.button {
+  width: 100%;
+  padding: 16px;
+  background-color: var(--gold-primary);
+  color: var(--bg-color);
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 4px;
+}
+
+.button:hover:not(:disabled) {
+  background-color: var(--gold-hover);
+  box-shadow: var(--shadow-gold);
+}
+
+.button:disabled {
+  background-color: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

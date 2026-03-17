@@ -1,0 +1,247 @@
+.checkoutPage {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.card, .cardSticky {
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-black);
+}
+
+.cardSticky {
+  position: sticky;
+  top: 100px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  color: var(--gold-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+}
+
+.sectionIcon {
+  color: var(--text-muted);
+}
+
+/* Forms */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.inputGroup label {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.inputGroup input {
+  background: var(--surface-color-light);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 14px 16px;
+  border-radius: 6px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  transition: var(--transition);
+  outline: none;
+}
+
+.inputGroup input:focus {
+  border-color: var(--gold-primary);
+}
+
+.inputGroup input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+/* Summary Box */
+.summaryItems {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.summaryItem img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemName {
+  font-family: var(--font-serif);
+  font-size: 14px;
+}
+
+.itemQty {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.itemPrice {
+  font-weight: 600;
+  color: var(--gold-primary);
+}
+
+.totals {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.totalsRow {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.grandTotal {
+  color: var(--text-main);
+  font-size: 20px;
+  font-weight: 600;
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+}
+
+.grandTotal span:last-child {
+  color: var(--gold-primary);
+  font-family: var(--font-serif);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 18px;
+  background: var(--gold-primary);
+  color: var(--bg-color);
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 6px;
+}
+
+.submitBtn:hover {
+  background: var(--gold-hover);
+  box-shadow: var(--shadow-gold);
+}
+
+.successContainer, .emptyContainer {
+  max-width: 600px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 60px 40px;
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.successIcon {
+  color: #10b981; /* Green success */
+  margin-bottom: 24px;
+}
+
+.iconMuted {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.redirectText {
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cardSticky {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .container {
+    padding: 20px;
+  }
+}
