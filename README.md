@@ -11,3 +11,4 @@ Enriched Content Integration: Specialized product detail pages with embedded You
 Global Scalability: Modular frontend-backend separation designed to handle international traffic with optimized state management via React Context API.
 
 The platform aims to bridge the gap between premium hookah brands and global enthusiasts by providing a localized, secure, and visually sophisticated digital marketplace.
+Link -> https://royalhookah-yunus-emre-gurleks-projects.vercel.app
