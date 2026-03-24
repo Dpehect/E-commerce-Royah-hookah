@@ -1,16 +1,13 @@
-# React + Vite
+This high-performance e-commerce solution is specifically engineered for the international distribution of premium hookah tobacco, built with a robust architecture using React, Node.js, Express, and MongoDB.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Dynamic Localization: Integrated region selection overlay (Turkey, Europe, Russia) that automatically updates currency (TRY, EUR, RUB) and content across Turkish, English, and Russian languages.
 
-Currently, two official plugins are available:
+Premium UI/UX: A luxury, responsive interface developed with CSS Modules, featuring LocalStorage-persistent dark and light mode management for a seamless user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Advanced Product Management: Highly optimized filtering system by brand, aroma, and technical specifications, drawing data from a structured MongoDB/JSON backend.
 
-## React Compiler
+Enriched Content Integration: Specialized product detail pages with embedded YouTube video demonstrations, technical spec tables, and external reference links for global trade.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Global Scalability: Modular frontend-backend separation designed to handle international traffic with optimized state management via React Context API.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The platform aims to bridge the gap between premium hookah brands and global enthusiasts by providing a localized, secure, and visually sophisticated digital marketplace.
