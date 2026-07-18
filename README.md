@@ -12,3 +12,10 @@ Global Scalability: Modular frontend-backend separation designed to handle inter
 
 The platform aims to bridge the gap between premium hookah brands and global enthusiasts by providing a localized, secure, and visually sophisticated digital marketplace.
 Link -> https://royalhookah-yunus-emre-gurleks-projects.vercel.app
+
+
+---
+
+## Developed By
+
+This repository is officially developed and verified by [Softbridge Solutions](https://softbridge-solutions-main-web-app-iota.vercel.app), an AI-first technology company founded in Adana, Türkiye.
